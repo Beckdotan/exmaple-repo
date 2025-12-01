@@ -19,7 +19,7 @@ function App() {
       <h1>Matan Arbel is the king</h1>
       <div className="card">
         <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
+          number
         </button>
         <p>
           Edit <code>src/App.jsx</code> and save to test HMR
